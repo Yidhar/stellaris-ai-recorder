@@ -9,11 +9,21 @@
 
 不录 AI 或其他玩家的命令，也不录聊天。记录里没有账号、Steam ID 或电脑信息；你在游戏里自己起的名字（比如重命名舰队）可能会出现在命令参数里。
 
-插件只把记录写到本地，不会自动上传。要不要发给我们，由你决定。
+## 自动发送
+
+插件本身只把记录写到本地。从 0.5.0 起，[stellaris-launcher](https://github.com/Yidhar/stellaris-launcher)（0.1.16 及以上）会在一局游戏关闭后，把这局的记录**匿名**发送到 stellarismod.com，用来训练 stellaris-ai 网络：
+
+- 只发送录制文件本身（压缩后），以及它的大小、SHA-256、游戏版本和插件版本
+- 不发送站点账号、Steam ID 或机器标识，登录与否都一样
+- 记录存在一个不公开的存储桶里，只用于训练
+- 游戏还开着时，正在写的那一局不会发送
+- 0.5.0 之前的版本（Stellaris 4.5.3 及更早）录下的记录不会发送，一直留在你的电脑上
+
+不想发送：在启动器的设置里关掉「把 stellaris-ai 录制器的录像发给 stellarismod.com」。也可以设置环境变量 `STL_NO_RECORDINGS=1`。关掉以后，记录照样写到本地。
 
 ## 使用要求
 
-- Stellaris **4.5.3**（`stellaris.exe` 构建 `0x6AE49C1B`）。其他版本插件不会启动
+- Stellaris **4.6.0**（`stellaris.exe` 构建 `0x6AF6BDEC`）。其他版本插件不会启动
 - 用 [stellaris-launcher](https://github.com/Yidhar/stellaris-launcher) 启动游戏：只有它会加载这类插件
 
 ## 安装
@@ -35,15 +45,13 @@ stl launch
 
 进入一局游戏后就开始录制，正常游玩即可。
 
-## 把记录发回来
-
-记录在：
+## 记录在哪
 
 ```
 文档\Paradox Interactive\Stellaris\plugins\stellaris-ai\recordings\
 ```
 
-每次启动游戏生成一个 `.jsonl` 文件。整局完整游玩的记录最有用，开局到中期尤其重要。把文件打包发给联系你的人。
+每次启动游戏生成一个 `.jsonl` 文件。整局完整游玩的记录最有用，开局到中期尤其重要。启动器会自动发送（见上文）；关掉了自动发送的话，也可以把文件打包发给联系你的人。
 
 ## 关闭录制
 
