@@ -18,12 +18,13 @@
 - 记录存在一个不公开的存储桶里，只用于训练
 - 游戏还开着时，正在写的那一局不会发送
 - 0.5.0 之前的版本（Stellaris 4.5.3 及更早）录下的记录不会发送，一直留在你的电脑上
+- 插件随游戏更新后，之前在旧版 4.6 里录的、还没发出去的记录照样发送（需要启动器 0.1.17 及以上）
 
 不想发送：在启动器的设置里关掉「把 stellaris-ai 录制器的录像发给 stellarismod.com」。也可以设置环境变量 `STL_NO_RECORDINGS=1`。关掉以后，记录照样写到本地。
 
 ## 使用要求
 
-- Stellaris **4.6.0**（`stellaris.exe` 构建 `0x6AF6BDEC`）。其他版本插件不会启动
+- Stellaris **4.6.1**（`stellaris.exe` 构建 `0x6B07CC2B`）。其他版本插件不会启动；4.6.0 请用 [v0.5.1](https://github.com/Yidhar/stellaris-ai-recorder/releases/tag/v0.5.1)
 - 用 [stellaris-launcher](https://github.com/Yidhar/stellaris-launcher) 启动游戏：只有它会加载这类插件
 
 ## 安装
