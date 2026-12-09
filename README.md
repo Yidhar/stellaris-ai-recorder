@@ -24,7 +24,7 @@
 
 ## 使用要求
 
-- Stellaris **4.6.1**（`stellaris.exe` 构建 `0x6B07CC2B`）。其他版本插件不会启动；4.6.0 请用 [v0.5.1](https://github.com/Yidhar/stellaris-ai-recorder/releases/tag/v0.5.1)
+- Stellaris **4.6.2**（`stellaris.exe` 构建 `0x6B12A621`）。其他版本插件不会启动；4.6.1 请用 [v0.6.0](https://github.com/Yidhar/stellaris-ai-recorder/releases/tag/v0.6.0)，4.6.0 请用 [v0.5.1](https://github.com/Yidhar/stellaris-ai-recorder/releases/tag/v0.5.1)
 - 用 [stellaris-launcher](https://github.com/Yidhar/stellaris-launcher) 启动游戏：只有它会加载这类插件
 
 ## 安装
